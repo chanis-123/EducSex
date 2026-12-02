@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EducSex Villa Victoria: información confiable, orientación y redes de apoyo para adolescentes.">
+  <title>EducSex | Villa Victoria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/style.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+      <span class="brand-mark">E</span><span>Educ<span class="brand-accent">Sex</span><small class="d-block brand-sub">VILLA VICTORIA</small></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li><a class="nav-link" href="#conoce">Conócete</a></li>
+        <li><a class="nav-link" href="#mitos">Mitos y realidades</a></li>
+        <li><a class="nav-link" href="#derechos">Tus derechos</a></li>
+        <li><a class="nav-link" href="#apoyo">Centros de apoyo</a></li>
+        <li><a class="nav-link" href="#evaluacion">Evaluación</a></li>
+        <li><button class="btn btn-outline-brand btn-sm ms-lg-2" data-bs-toggle="modal" data-bs-target="#loginModal">Iniciar sesión</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> INFORMACIÓN · RESPETO · ACOMPAÑAMIENTO</span>
+        <h1>Tu futuro también<br><span>merece cuidado.</span></h1>
+        <p class="hero-copy">Un espacio cercano y confiable para aprender sobre salud sexual y reproductiva, resolver dudas y conocer dónde encontrar apoyo.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a class="btn btn-brand btn-lg" href="#conoce">Explorar información <span>→</span></a>
+          <a class="btn btn-soft btn-lg" href="#apoyo">Encontrar apoyo</a>
+        </div>
+        <div class="hero-note"><span class="note-icon">♡</span> Aprender te ayuda a tomar decisiones informadas, sin juicios.</div>
+      </div>
+      <div class="col-lg-5">
+        <div class="hero-art">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <img src="assets/hero-illustration.svg" alt="Ilustración de jóvenes acompañándose y aprendiendo">
+          <div class="floating-card card-one"><span>✦</span> Tu voz importa</div>
+          <div class="floating-card card-two"><span>✓</span> Información confiable</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="trust-strip">
+ <div class="container d-flex flex-wrap justify-content-center gap-4 gap-md-5">
+  <span>♡ Información sin prejuicios</span><span>✦ Privacidad y respeto</span><span>◎ Redes de apoyo</span>
+ </div>
+</section>
+
+<main>
+<section class="section-pad" id="conoce">
+ <div class="container">
+  <div class="section-heading text-center mx-auto">
+   <span class="section-kicker">UN ESPACIO PARA TI</span><h2>Conocer es <span>decidir mejor.</span></h2>
+   <p>La educación sexual integral ofrece herramientas para cuidar la salud, reconocer derechos y construir un proyecto de vida.</p>
+  </div>
+  <div class="row g-4 mt-2">
+   <div class="col-md-4"><article class="info-card h-100"><div class="icon-bubble lilac">♡</div><h3>Conoce tu cuerpo</h3><p>Aprende sobre los cambios de la adolescencia, la salud y el autocuidado desde información científica y respetuosa.</p></article></div>
+   <div class="col-md-4"><article class="info-card h-100"><div class="icon-bubble peach">✧</div><h3>Decide con información</h3><p>Identifica fuentes confiables, conoce opciones de orientación y recuerda que puedes hacer preguntas sin sentir vergüenza.</p></article></div>
+   <div class="col-md-4"><article class="info-card h-100"><div class="icon-bubble mint">♧</div><h3>Construye tu proyecto</h3><p>Tus metas educativas, personales y profesionales importan. Pedir apoyo puede ayudarte a tomar decisiones con calma.</p></article></div>
+  </div>
+ </div>
+</section>
+
+<section class="section-pad section-tint" id="mitos">
+ <div class="container">
+  <div class="row align-items-end mb-4">
+   <div class="col-lg-8"><span class="section-kicker">APRENDE A IDENTIFICARLOS</span><h2>Mitos y <span>realidades</span></h2><p class="section-intro">Selecciona una tarjeta para descubrir información que te ayude a distinguir rumores de hechos.</p></div>
+  </div>
+  <div class="row g-3" id="mythGrid">
+   <div class="col-md-6"><button class="myth-card w-100 text-start" data-answer="La menstruación no es un método anticonceptivo. El embarazo puede ocurrir si hay una relación sexual con posibilidad de fecundación. Para dudas sobre anticoncepción, consulta a personal de salud."><span class="myth-tag">MITO</span><strong>“No puede ocurrir un embarazo la primera vez”.</strong><span class="myth-more">Ver realidad +</span></button></div>
+   <div class="col-md-6"><button class="myth-card w-100 text-start" data-answer="Los condones reducen el riesgo de embarazo y de muchas infecciones de transmisión sexual cuando se usan correctamente en cada relación. El personal de salud puede orientar sobre su uso."><span class="myth-tag reality">REALIDAD</span><strong>“Los condones ayudan a prevenir embarazos e ITS”.</strong><span class="myth-more">Ver explicación +</span></button></div>
+   <div class="col-md-6"><button class="myth-card w-100 text-start" data-answer="La responsabilidad del cuidado y la prevención es compartida. Todas las personas tienen derecho a recibir información y atención respetuosa."><span class="myth-tag">MITO</span><strong>“La prevención es responsabilidad de una sola persona”.</strong><span class="myth-more">Ver realidad +</span></button></div>
+   <div class="col-md-6"><button class="myth-card w-100 text-start" data-answer="Puedes acudir a servicios de salud para recibir orientación. Pregunta directamente por la confidencialidad, los servicios para adolescentes y las reglas aplicables en tu centro de atención."><span class="myth-tag reality">REALIDAD</span><strong>“Las y los adolescentes pueden pedir orientación en salud”.</strong><span class="myth-more">Ver explicación +</span></button></div>
+  </div>
+  <div class="myth-answer mt-3" id="mythAnswer" aria-live="polite">Elige una tarjeta para conocer su explicación.</div>
+ </div>
+</section>
+
+<section class="section-pad" id="derechos">
+ <div class="container">
+  <div class="row g-5 align-items-center">
+   <div class="col-lg-5"><img class="rights-image" src="assets/rights-illustration.svg" alt="Ilustración de manos y corazones que representan respeto y derechos"></div>
+   <div class="col-lg-7"><span class="section-kicker">TU BIENESTAR ES IMPORTANTE</span><h2>Tus derechos, <span>tu bienestar.</span></h2>
+    <p class="section-intro">Todas las personas tienen derecho a recibir información y servicios de salud sexual y reproductiva con dignidad, privacidad y sin discriminación.</p>
+    <div class="rights-list">
+     <div><span>01</span><p><b>Información clara y científica.</b><br>Recibir orientación comprensible para tomar decisiones informadas.</p></div>
+     <div><span>02</span><p><b>Igualdad y no discriminación.</b><br>Ser tratado con respeto, sin importar tu situación o identidad.</p></div>
+     <div><span>03</span><p><b>Privacidad y confidencialidad.</b><br>Preguntar al personal de salud cómo protege tus datos y qué límites legales existen.</p></div>
+     <div><span>04</span><p><b>Decidir sobre tu proyecto de vida.</b><br>Tus estudios, metas y bienestar socioemocional merecen acompañamiento.</p></div>
+    </div>
+    <p class="small text-muted mt-3">Esta sección es educativa y no sustituye asesoría médica o legal. Consulta fuentes oficiales para conocer el alcance de cada derecho.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section-pad stats-section" id="estadisticas">
+ <div class="container">
+  <div class="row align-items-center g-4">
+   <div class="col-lg-6"><span class="section-kicker">VILLA VICTORIA · ESTADO DE MÉXICO</span><h2>Entender el contexto <span>también importa.</span></h2>
+    <p class="section-intro">El embarazo adolescente es un tema relacionado con múltiples factores sociales, educativos, económicos y de acceso a servicios de salud. Consulta datos oficiales antes de elaborar conclusiones sobre el municipio.</p>
+    <div class="source-list">
+     <a href="https://www.inegi.org.mx/" target="_blank" rel="noopener">↗ INEGI · Estadísticas oficiales</a>
+     <a href="https://salud.edomex.gob.mx/" target="_blank" rel="noopener">↗ Secretaría de Salud del Estado de México</a>
+     <a href="https://www.gob.mx/salud" target="_blank" rel="noopener">↗ Secretaría de Salud · México</a>
+    </div>
+   </div>
+   <div class="col-lg-6"><div class="data-card">
+    <div class="data-card-top"><span class="data-label">MÓDULO DE ESTADÍSTICA</span><span class="data-icon">▥</span></div>
+    <h3>Datos que deben investigarse</h3>
+    <div class="data-row"><span>Nacimientos por grupo de edad materna</span><b>INEGI</b></div>
+    <div class="data-row"><span>Escolaridad y continuidad educativa</span><b>INEGI</b></div>
+    <div class="data-row"><span>Localidad y distribución geográfica</span><b>INEGI</b></div>
+    <div class="data-row"><span>Acceso a servicios de salud</span><b>Salud EDOMEX</b></div>
+    <p class="data-disclaimer">No se muestran cifras municipales sin una fuente y un periodo verificables. Agrega aquí los datos oficiales encontrados, indicando año, población y enlace.</p>
+   </div></div>
+  </div>
+ </div>
+</section>
+
+<section class="section-pad section-tint" id="apoyo">
+ <div class="container">
+  <div class="section-heading"><span class="section-kicker">NO TIENES QUE RESOLVER TODO A SOLAS</span><h2>Encuentra una red <span>de apoyo.</span></h2><p>Consulta los servicios de salud y confirma horarios, ubicación y atención para adolescentes antes de acudir.</p></div>
+  <div class="row g-4 mt-2">
+   <div class="col-lg-7"><div class="map-panel">
+    <div class="map-placeholder"><div class="map-pin">＋</div><h3>Centros de atención en Villa Victoria</h3><p>Abre el mapa para localizar unidades médicas cercanas. Verifica la información con la institución correspondiente.</p>
+     <a class="btn btn-brand" href="https://www.google.com/maps/search/centro+de+salud+Villa+Victoria+Estado+de+M%C3%A9xico" target="_blank" rel="noopener">Abrir mapa de centros ↗</a>
+    </div>
+   </div></div>
+   <div class="col-lg-5"><div class="support-card"><span class="support-icon">✆</span><h3>Orientación y atención</h3><p>Acércate a tu centro de salud o a una unidad del IMSS-Bienestar y pregunta por orientación para adolescentes, salud sexual y reproductiva y servicios disponibles.</p><hr><b>Antes de acudir:</b><ul><li>Confirma dirección y horario.</li><li>Pregunta qué documentos necesitas.</li><li>Consulta cómo se maneja la confidencialidad.</li></ul><a href="https://www.imssbienestar.gob.mx/" target="_blank" rel="noopener">Sitio oficial IMSS-Bienestar ↗</a></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="section-pad" id="evaluacion">
+ <div class="container">
+  <div class="quiz-wrap">
+   <div class="quiz-heading"><span class="section-kicker">PON A PRUEBA LO QUE APRENDISTE</span><h2>Pequeña evaluación <span>EducSex.</span></h2><p>Responde estas preguntas y recibe retroalimentación inmediata.</p></div>
+   <div id="quiz">
+    <div class="quiz-progress"><span id="questionCount">Pregunta 1 de 4</span><div class="progress"><div class="progress-bar" id="progressBar" style="width:25%"></div></div></div>
+    <h3 id="questionText">¿Cuál es una fuente adecuada para consultar estadísticas oficiales?</h3>
+    <div id="answers" class="answer-list"></div>
+    <div id="feedback" class="feedback" aria-live="polite"></div>
+    <button id="nextQuestion" class="btn btn-brand mt-3" disabled>Siguiente pregunta →</button>
+   </div>
+   <div id="quizResult" class="quiz-result d-none"></div>
+  </div>
+ </div>
+</section>
+
+<section class="section-pad chat-section" id="orientacion">
+ <div class="container">
+  <div class="row align-items-center g-5">
+   <div class="col-lg-5"><span class="section-kicker">UN ESPACIO PARA PREGUNTAR</span><h2>Orientación <span>sin juicios.</span></h2><p class="section-intro">Este chat de demostración ofrece información general y te ayuda a encontrar el siguiente paso. No es un servicio médico, no está conectado a una persona y no debe utilizarse para emergencias.</p><div class="privacy-note">🔒 No escribas tu nombre, dirección, escuela, teléfono ni datos personales.</div></div>
+   <div class="col-lg-7"><div class="chat-box">
+    <div class="chat-header"><div class="chat-avatar">E</div><div><b>Asistente EducSex</b><small>Orientación informativa · Demo</small></div><span class="online-dot"></span></div>
+    <div class="chat-messages" id="chatMessages"><div class="bot-message">¡Hola! Puedo compartir información general sobre derechos, prevención, embarazo adolescente y dónde buscar apoyo. ¿Sobre qué tema tienes dudas?</div></div>
+    <form id="chatForm" class="chat-input"><input id="chatInput" type="text" maxlength="250" placeholder="Escribe una pregunta general..." autocomplete="off" aria-label="Escribe una pregunta"><button aria-label="Enviar mensaje">➤</button></form>
+    <small class="chat-disclaimer">Respuestas automáticas de demostración; verifica la información con personal de salud.</small>
+   </div></div>
+  </div>
+ </div>
+</section>
+</main>
+
+
+<section class="section-pad section-tint d-none" id="roleDashboard">
+ <div class="container">
+  <div class="dashboard-head d-flex flex-wrap justify-content-between align-items-center gap-3">
+   <div><span class="section-kicker">ÁREA PERSONAL</span><h2 id="dashboardTitle">Panel EducSex</h2><p id="dashboardIntro" class="mb-0">Bienvenido/a.</p></div>
+   <button class="btn btn-outline-brand" id="logoutButton">Cerrar sesión</button>
+  </div>
+  <div id="dashboardContent" class="row g-4 mt-2"></div>
+ </div>
+</section>
+
+<footer class="footer">
+ <div class="container"><div class="row gy-4 align-items-center"><div class="col-md-6"><a class="navbar-brand text-white" href="#inicio"><span class="brand-mark">E</span> Educ<span class="brand-accent">Sex</span></a><p class="footer-copy">Información para decidir. Respeto para acompañar.<br>Proyecto académico · Villa Victoria, Estado de México.</p></div><div class="col-md-6 text-md-end"><a href="#derechos">Derechos</a><a href="#apoyo">Centros de apoyo</a><a href="#evaluacion">Evaluación</a><p class="copyright">© 2026 EducSex · Sitio educativo</p></div></div></div>
+</footer>
+
+<div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content login-modal">
+ <div class="modal-header border-0"><div><span class="section-kicker">BIENVENIDO/A</span><h3 class="modal-title">Acceso EducSex</h3></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+ <div class="modal-body"><div id="loginMessage" class="alert d-none"></div>
+  <form id="loginForm"><label class="form-label">Correo electrónico</label><input class="form-control mb-3" type="email" id="email" required placeholder="correo@ejemplo.com"><label class="form-label">Contraseña</label><input class="form-control mb-3" type="password" id="password" required minlength="6" placeholder="Mínimo 6 caracteres"><button class="btn btn-brand w-100" type="submit">Iniciar sesión</button></form>
+  <p class="small text-muted mt-3 mb-0">La autenticación real requiere configurar Supabase en <code>assets/config.js</code>. No uses datos reales en esta demostración.</p>
+ </div>
+</div></div></div>
+<div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="appToast" class="toast"><div class="toast-body" id="toastText"></div></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/config.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
